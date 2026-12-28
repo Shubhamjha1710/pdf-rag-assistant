@@ -3,7 +3,7 @@
 import math
 from collections.abc import Sequence
 
-from pdf_qa.documents import DocumentChunk
+from pdf_rag_assistant.documents import DocumentChunk
 
 
 def cosine_similarity(left: Sequence[float], right: Sequence[float]) -> float:

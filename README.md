@@ -1,4 +1,4 @@
-# Chat with PDF
+# PDF RAG Assistant
 
 A Streamlit application that lets you ask questions about an uploaded PDF. It
 extracts page text, indexes overlapping text chunks with Gemini embeddings, and
@@ -33,7 +33,7 @@ OpenAI API key or service is used. The `.env` file is ignored by git.
 
 ```text
 app.py                  Streamlit UI and session state
-pdf_qa/
+pdf_rag_assistant/
   documents.py          PDF extraction and page-aware chunking
   llm.py                Gemini embedding and answer-generation clients
   pipeline.py           Indexing, retrieval, and grounded answers

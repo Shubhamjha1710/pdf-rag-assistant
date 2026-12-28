@@ -5,7 +5,7 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Streamlit: Chat with PDF",
+            "name": "Streamlit: PDF RAG Assistant",
             "type": "debugpy",
             "request": "launch",
             "module": "streamlit",

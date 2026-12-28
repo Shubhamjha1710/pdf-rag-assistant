@@ -2,9 +2,9 @@
 
 from dataclasses import dataclass
 
-from pdf_qa.documents import DocumentChunk, chunk_pages, extract_pdf_pages
-from pdf_qa.llm import GeminiProvider
-from pdf_qa.retrieval import rank_chunks
+from pdf_rag_assistant.documents import DocumentChunk, chunk_pages, extract_pdf_pages
+from pdf_rag_assistant.llm import GeminiProvider
+from pdf_rag_assistant.retrieval import rank_chunks
 
 MINIMUM_SIMILARITY = 0.2
 RETRIEVAL_LIMIT = 5

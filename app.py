@@ -10,14 +10,14 @@ from openai import OpenAIError
 from pypdf.errors import PdfReadError
 import streamlit as st
 
-from pdf_qa.llm import GeminiProvider
-from pdf_qa.pipeline import PDFIndex, PDFQuestionAnswerer
+from pdf_rag_assistant.llm import GeminiProvider
+from pdf_rag_assistant.pipeline import PDFIndex, PDFQuestionAnswerer
 
 
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
-st.set_page_config(page_title="Chat with PDF", page_icon="📄", layout="centered")
-st.title("Chat with PDF")
+st.set_page_config(page_title="PDF RAG Assistant", page_icon="📄", layout="centered")
+st.title("PDF RAG Assistant")
 st.write("Upload a PDF and ask questions answered from its contents.")
 
 api_key = os.getenv("GEMINI_API_KEY")
